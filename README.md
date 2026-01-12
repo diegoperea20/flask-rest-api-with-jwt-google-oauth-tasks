@@ -1,4 +1,4 @@
-# Flask REST API with JWT and Google OAuth
+# Flask REST API with JWT and Google OAuth Tasks
 
 [Spanish version](#spanish)
 
