@@ -2,6 +2,12 @@
 
 [Spanish version](#spanish)
 
+same project in others backends:
+
+[Fastapi](https://github.com/diegoperea20/fastapi-google-auth-backend-tasks)
+
+[Django](https://github.com/diegoperea20/django-google-authentication-api-tasks)
+
 This is a REST API built with Flask that implements two authentication methods:
 
 - **JWT Authentication**: Traditional login and registration with username/password
