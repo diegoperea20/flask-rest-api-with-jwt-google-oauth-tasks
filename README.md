@@ -8,6 +8,10 @@ same project in others backends:
 
 [Django](https://github.com/diegoperea20/django-google-authentication-api-tasks)
 
+Frontend
+
+[Nextjs](https://github.com/diegoperea20/nextjs-frontend-jwt-api-backend-integration-tasks)
+
 This is a REST API built with Flask that implements two authentication methods:
 
 - **JWT Authentication**: Traditional login and registration with username/password
@@ -299,6 +303,16 @@ Created by [Diego Ivan Perea Montealegre](https://github.com/diegoperea20)
 Esta es una API REST construida con Flask que implementa dos métodos de autenticación:
 - **Autenticación JWT**: Login y registro tradicional con username/password
 - **Autenticación OAuth 2.0**: Login con Google
+
+Mismo project pero con otros backends:
+
+[Fastapi](https://github.com/diegoperea20/fastapi-google-auth-backend-tasks)
+
+[Django](https://github.com/diegoperea20/django-google-authentication-api-tasks)
+
+Frontend
+
+[Nextjs](https://github.com/diegoperea20/nextjs-frontend-jwt-api-backend-integration-tasks)
 
 ## 📋 Requisitos Previos
 
